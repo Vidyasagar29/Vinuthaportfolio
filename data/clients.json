@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T23:58:40.760Z",
+  "lastUpdated": "2026-12-16T14:59:59.277Z",
   "clients": [
     {
       "clientId": "Vinutha",
@@ -12,13 +12,13 @@
       "putIV": 12,
       "callIV": 11,
       "expiryDate": "2026-12-30T10:00:00.000Z",
-      "timeToExpiryYears": 0.0395,
-      "currentValue": 1684526.788605,
+      "timeToExpiryYears": 0.037785,
+      "currentValue": 1670447.149037,
       "initialValue": 1627535,
-      "pnl": 56991.788605,
-      "spot": 25900.6,
-      "putNow": 15.234728,
-      "callNow": 0.037981,
+      "pnl": 42912.149037,
+      "spot": 25666.7,
+      "putNow": 32.491349,
+      "callNow": 0.004441,
       "quantity": 65
     },
     {
@@ -32,13 +32,13 @@
       "putIV": 15,
       "callIV": 11,
       "expiryDate": "2026-12-30T10:00:00.000Z",
-      "timeToExpiryYears": 0.0395,
-      "currentValue": 64928071.975713,
+      "timeToExpiryYears": 0.037785,
+      "currentValue": 64672187.757141,
       "initialValue": 65587500,
-      "pnl": -659428.024287,
-      "spot": 25900.6,
-      "putNow": 332.964455,
-      "callNow": 0.000021,
+      "pnl": -915312.242859,
+      "spot": 25666.7,
+      "putNow": 463.476872,
+      "callNow": 0.000001,
       "quantity": 2475
     }
   ]
